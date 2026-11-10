@@ -1,4 +1,4 @@
 <p>
-<img width="500" height="500" alt="wifies" src="https://github.com/user-attachments/assets/92a3eace-8ca9-4c02-8cbc-06d33e0b4b3c" />
+<img width="300" height="300" alt="wifies" src="https://github.com/user-attachments/assets/92a3eace-8ca9-4c02-8cbc-06d33e0b4b3c" />
 </p>
 go to my main instead bruh

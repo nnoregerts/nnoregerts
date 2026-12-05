@@ -3,5 +3,5 @@
 </p>
 go to my main instead bruh
 <br>
-HEY SO WHAT THE HELL HOW DID I GET 600 FOLLS ?
+HEY SO WHAT THE HELL HOW DID I GET 600 FOLLS
 </br>
